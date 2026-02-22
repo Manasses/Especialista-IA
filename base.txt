@@ -1,3 +1,8 @@
-A empresa utiliza arquitetura RAG para reduzir alucinações.
-O sistema roda localmente usando LM Studio.
-O modelo Gemma 3 1B IT é leve e roda em CPU.
+TEMA PRINCIPAL: REGRAS E CONDUTA DE ARBITRAGEM NO FUTEBOL PROFISSIONAL
+
+Este documento descreve as diretrizes fundamentais para a atuação de árbitros em partidas oficiais. 
+
+1. O Papel do Árbitro: O árbitro é a autoridade máxima em campo, responsável por zelar pela aplicação das leis do jogo e pela segurança dos atletas.
+2. Infrações e Faltas: O texto detalha a diferença entre faltas técnicas, condutas antidesportivas e o uso de cartões amarelos e vermelhos.
+3. Tecnologia no Esporte: Aborda o funcionamento do Árbitro Assistente de Vídeo (VAR) e como ele auxilia em decisões de lances cruciais como gols, pênaltis e impedimentos.
+4. Resumo: O objetivo central deste arquivo é servir como um manual de consulta rápida para interpretações de regras complexas durante uma competição.
